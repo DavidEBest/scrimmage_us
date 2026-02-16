@@ -5,6 +5,7 @@ import GoogleAnalytics from './components/GoogleAnalytics';
 import Home from './pages/Home';
 import Services from './pages/Services';
 import Work from './pages/Work';
+import About from './pages/About';
 import Writing from './pages/Writing';
 import Contact from './pages/Contact';
 import LeadMagnet from './pages/LeadMagnet';
@@ -31,6 +32,7 @@ function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/services" element={<Services />} />
+            <Route path="/about" element={<About />} />
             <Route path="/work" element={<Work />} />
             {/* <Route path="/writing" element={<Writing />} /> */} {/* Hidden until blog posts are ready */}
             <Route path="/contact" element={<Contact />} />
